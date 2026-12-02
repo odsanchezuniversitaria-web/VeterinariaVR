@@ -16,6 +16,7 @@ const guides = {
   '13ScenaAnatomia': ['Explorar los sistemas del perro', 'Elige un sistema por nombre. Agarra una pieza para verla de cerca, gírala y devuélvela al detector al terminar.'],
   '17ScenaVacaItis': ['Recorrer las fases de laminitis', 'Usa Anterior y Siguiente para comparar fases. En la fase de inspección, sujeta la pezuña, observa la suela y suéltala antes de avanzar.'],
   '9ScenaElementoP': ['Completar el equipo y clasificar residuos', 'Consulta el rol activo. Arrastra la prenda a la zona compatible del maniquí y clasifica los residuos en la caneca correspondiente. La escena registra errores, tiempo y racha.'],
+  'EndoscopiaCanina': ['Preparar el endoscopio Olympus', 'Localiza la torre, el mango y el paciente. El panel de la estación indica el paso actual.'],
   'EscenaPuente': ['Cambio de práctica', 'Esta sala se utiliza durante la carga. Selecciona un destino en Escenas si entraste directamente.']
 };
 
